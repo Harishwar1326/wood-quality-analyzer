@@ -1,0 +1,26 @@
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+
+# Git/editor noise
+.git/
+.gitignore
+.vscode/
+
+# Build/test/cache
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Large training data not needed at runtime
+dataset/
+
+# Local logs
+*.log
